@@ -2,7 +2,6 @@
 
 # taps
 tap 'antoniorodr/memo'
-tap 'gastownhall/gascity'
 tap 'hamed-elfayome/claude-usage'
 
 # formula
@@ -16,7 +15,6 @@ brew 'container'
 brew 'coreutils'
 brew 'direnv'
 brew 'gastown'
-brew 'gastownhall/gascity/gascity'
 brew 'git'
 brew 'jq'
 brew 'kube-ps1'
