@@ -53,6 +53,7 @@ fi
 if is_installed kube-ps1; then
   . "$(brew --prefix)/opt/kube-ps1/share/kube-ps1.sh"
   export KUBE_PS1_SYMBOL_ENABLE=false
+  export KUBE_PS1_HIDE_IF_NOCONTEXT=true
 fi
 
 if is_cask_installed docker-desktop; then
